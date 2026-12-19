@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>แบบตอบรับการเข้าร่วมกิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570 | จังหวัดอุบลราชธานี</title>
+  <meta name="description" content="แบบตอบรับการเข้าร่วมกิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570 หน่วยงานในสังกัดกระทรวงศึกษาธิการ และพันธมิตรในพื้นที่จังหวัดอุบลราชธานี วันเสาร์ที่ 16 มกราคม 2570 เวลา 16.00 น. ณ ห้องทับทิมสยาม 3 โรงแรมสุนีย์แกรนด์อุบลราชธานี" />
+
+  <!-- Google Fonts: Prompt & Sarabun -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Sarabun', 'sans-serif'],
+            heading: ['Prompt', 'sans-serif']
+          },
+          colors: {
+            lotus: {
+              950: '#5B1035',
+              900: '#83184B',
+              800: '#9D1755',
+              700: '#BE1864',
+              600: '#D14D87',
+              300: '#EAA2C4',
+              200: '#F3C1D8',
+              100: '#FCE7F1',
+              50: '#FDF4F8'
+            },
+            gold: {
+              700: '#8C620E',
+              600: '#A67814',
+              500: '#C69320',
+              400: '#DDA938',
+              100: '#FBF4E2',
+              50: '#FEFBF2'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Sarabun', sans-serif;
+      background-color: #FDF4F8;
+      background-image:
+        radial-gradient(ellipse 85% 420px at 50% 0%, rgba(235, 148, 189, 0.24) 0%, rgba(253, 244, 248, 0) 72%);
+      color: #1F1219;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: 'Prompt', sans-serif;
+    }
+
+    h1 {
+      font-size: 1.625rem;
+      line-height: 1.3;
+    }
+
+    h2 {
+      font-size: 1.125rem;
+      line-height: 1.35;
+    }
+
+    h3 {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    ::selection {
+      background-color: #9D1755;
+      color: #FFFFFF;
+    }
+
+    input, textarea, select {
+      caret-color: #83184B;
+    }
+
+    /* Subtle themed scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+      height: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FCE7F1;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D98BB0;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9D1755;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Focus rings */
+    .field-input:focus-visible,
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid #C69320;
+      outline-offset: 2px;
+    }
+
+    /* Google-Forms-like crisp section card */
+    .form-card {
+      background: #FFFFFF;
+      border: 1px solid #F1D3E2;
+      border-radius: 1rem;
+      padding: 1.25rem;
+      box-shadow: 0 2px 10px rgba(131, 24, 75, 0.05);
+    }
+    .form-card-flush {
+      background: #FFFFFF;
+      border: 1px solid #F1D3E2;
+      border-radius: 1rem;
+      box-shadow: 0 2px 10px rgba(131, 24, 75, 0.05);
+    }
+
+    /* Radio option state */
+    .choice-option {
+      transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .choice-option:has(input:checked) {
+      background-color: #FDF2F7;
+      border-color: #83184B;
+      box-shadow: 0 0 0 1px #83184B;
+    }
+
+    /* Smooth reveal transition for conditional sections */
+    @keyframes panelReveal {
+      from {
+        opacity: 0;
+        transform: translateY(-6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .panel-reveal {
+      animation: panelReveal 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Field invalid state */
+    .field-invalid {
+      border-color: #BE123C !important;
+      background-color: #FFF5F7 !important;
+    }
+
+    /* SweetAlert2 Thai Typography */
+    .swal2-popup {
+      font-family: 'Sarabun', sans-serif !important;
+      border-radius: 1rem !important;
+      padding: 1.5rem !important;
+    }
+    .swal2-title {
+      font-family: 'Prompt', sans-serif !important;
+      font-size: 1.2rem !important;
+      font-weight: 600 !important;
+      color: #83184B !important;
+    }
+    .swal2-confirm {
+      font-family: 'Prompt', sans-serif !important;
+      border-radius: 0.75rem !important;
+      font-weight: 500 !important;
+    }
+
+    /* Dropzone drag-active state */
+    .dropzone-active {
+      border-color: #83184B !important;
+      background-color: #FCE7F1 !important;
+    }
+
+    /* Print Receipt Styling */
+    @media print {
+      body {
+        background: #FFFFFF !important;
+        background-image: none !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .form-card,
+      .form-card-flush {
+        box-shadow: none !important;
+        border: 1px solid #CBD5E1 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Main Centered Google-Forms-Style Column -->
+  <main class="w-full max-w-[760px] mx-auto px-3.5 sm:px-5 pt-4 sm:pt-7 pb-12 flex-1 space-y-4">
+
+    <!-- =========================================================
+         1. PINK UBON RATCHATHANI BANNER HEADER (1600x400)
+         ========================================================= -->
+    <header class="overflow-hidden rounded-2xl border border-lotus-200 shadow-md bg-lotus-900">
+      <img
+        id="eventBannerImg"
+        src="assets/banner-rsvp.png"
+        alt="แบบตอบรับการเข้าร่วมกิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570 หน่วยงานในสังกัดกระทรวงศึกษาธิการ และพันธมิตรในพื้นที่จังหวัดอุบลราชธานี วันเสาร์ที่ 16 มกราคม 2570 เวลา 16.00 น. ณ ห้องทับทิมสยาม 3 โรงแรมสุนีย์แกรนด์อุบลราชธานี"
+        class="w-full h-auto block select-none"
+        onerror="document.getElementById('eventBannerImg').classList.add('hidden'); document.getElementById('bannerTextFallback').classList.remove('hidden');"
+      />
+      <!-- Graceful Fallback Banner (Only shown if external image fails to load) -->
+      <div
+        id="bannerTextFallback"
+        class="hidden px-5 py-7 text-center text-white"
+        style="color: #FFFFFF; background: radial-gradient(ellipse 65% 95% at 50% 48%, #83184B 0%, #9D1755 55%, #B82E6B 100%);"
+      >
+        <h2 class="font-heading text-xl sm:text-2xl font-bold">
+          กิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570
+        </h2>
+        <p class="font-heading text-sm sm:text-base font-semibold text-amber-200 mt-1">
+          หน่วยงานในสังกัดกระทรวงศึกษาธิการ และพันธมิตรในพื้นที่จังหวัดอุบลราชธานี
+        </p>
+        <p class="text-xs sm:text-sm text-rose-100 mt-2">
+          วันเสาร์ที่ 16 มกราคม 2570 เวลา 16.00 น. | ณ ห้องทับทิมสยาม 3 โรงแรมสุนีย์แกรนด์อุบลราชธานี
+        </p>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         2. TITLE & INVITATION INTRO CARD (Google Forms Signature Card)
+         ========================================================= -->
+    <section class="form-card-flush overflow-hidden border-t-[6px] border-t-lotus-900">
+      <div class="p-5 sm:p-7">
+        <h1 class="font-heading text-xl sm:text-[26px] font-bold text-lotus-950 leading-snug">
+          แบบตอบรับการเข้าร่วมกิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570
+        </h1>
+        <p class="mt-2.5 text-sm sm:text-[15.5px] text-slate-700 leading-relaxed max-w-[68ch]">
+          สำนักงานศึกษาธิการจังหวัดอุบลราชธานี ขอเรียนเชิญหน่วยงานในสังกัดกระทรวงศึกษาธิการ
+          และพันธมิตรในพื้นที่จังหวัดอุบลราชธานี โปรดแจ้งความประสงค์การเข้าร่วมกิจกรรมและการสนับสนุน
+          เพื่อใช้ในการจัดเตรียมสถานที่และต้อนรับผู้เข้าร่วมกิจกรรมอย่างสมเกียรติ
+        </p>
+
+        <!-- Event Details Strip -->
+        <div class="mt-4 pt-3.5 border-t border-lotus-100 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5 text-xs sm:text-sm text-lotus-950">
+          <div class="inline-flex items-center gap-2 font-medium">
+            <svg class="w-4 h-4 text-lotus-800 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="4" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>วันเสาร์ที่ 16 มกราคม 2570 เวลา 16.00 น.</span>
+          </div>
+          <div class="inline-flex items-center gap-2 font-medium">
+            <svg class="w-4 h-4 text-lotus-800 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>ณ ห้องทับทิมสยาม 3 โรงแรมสุนีย์แกรนด์อุบลราชธานี</span>
+          </div>
+        </div>
+
+        <!-- Required Notice + View Switcher -->
+        <div class="no-print mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2.5">
+          <p class="text-xs sm:text-sm text-rose-700 font-medium">
+            * ระบุคำถามที่จำเป็นต้องกรอก
+          </p>
+
+          <div class="inline-flex rounded-xl bg-lotus-50 p-1 border border-lotus-200" role="tablist" aria-label="สลับมุมมองแบบตอบรับและสรุปรายชื่อ">
+            <button
+              type="button"
+              id="tabFormBtn"
+              role="tab"
+              aria-selected="true"
+              onclick="switchView('form')"
+              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-lotus-900 text-white transition cursor-pointer"
+            >
+              กรอกแบบตอบรับ
+            </button>
+            <button
+              type="button"
+              id="tabSummaryBtn"
+              role="tab"
+              aria-selected="false"
+              onclick="switchView('summary')"
+              class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-lotus-900 hover:bg-lotus-100 transition cursor-pointer tabular-nums"
+            >
+              รายชื่อที่ตอบรับแล้ว (<span id="topResponseCount">0</span>)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Demo Mode Banner (Shown automatically when GAS_API_URL is still empty outside GAS) -->
+      <div id="demoNoticeBar" class="hidden no-print bg-gold-50 border-t border-gold-400/50 px-5 py-2.5 text-xs sm:text-sm text-lotus-950 flex items-start gap-2">
+        <svg class="w-4 h-4 text-gold-600 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="12" y1="8" x2="12" y2="12" />
+          <line x1="12" y1="16" x2="12.01" y2="16" />
+        </svg>
+        <span>
+          <strong>โหมดทดสอบหน้าเว็บ (Preview):</strong> ยังไม่ได้ระบุ <code class="px-1.5 py-0.5 rounded bg-gold-100 font-mono text-xs">GAS_API_URL</code> — ทดลองกรอกและส่งฟอร์มดูตัวอย่างได้ทันที เมื่อพร้อมใช้งานจริงให้นำ Web App URL จาก Google Apps Script มาใส่ในไฟล์ <code class="px-1 py-0.5 rounded bg-gold-100 font-mono text-xs">index.html</code>
+        </span>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. MAIN RSVP FORM VIEW
+         ========================================================= -->
+    <form id="rsvpForm" class="space-y-4" novalidate>
+
+      <!-- CARD A: รูปแบบการตอบรับเข้าร่วมงาน -->
+      <section class="form-card p-5 sm:p-6">
+        <h2 class="font-heading text-base sm:text-lg font-semibold text-lotus-950">
+          รูปแบบการตอบรับเข้าร่วมงาน <span class="text-rose-600">*</span>
+        </h2>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          โปรดเลือกรูปแบบการเข้าร่วมของหน่วยงานท่าน เพื่อแสดงหัวข้อที่เกี่ยวข้อง
+        </p>
+
+        <div class="mt-4 space-y-3" role="radiogroup" aria-label="รูปแบบการตอบรับเข้าร่วมงาน">
+          <!-- Option 1: เข้าร่วมเฉพาะเป็นเกียรติในงาน -->
+          <label class="choice-option flex items-start gap-3.5 p-4 rounded-xl border border-slate-200 cursor-pointer hover:border-lotus-300 hover:bg-lotus-50/50">
+            <input
+              type="radio"
+              name="participationType"
+              value="เข้าร่วมเฉพาะเป็นเกียรติในงาน"
+              class="mt-1 h-4 w-4 accent-[#83184B] shrink-0 cursor-pointer"
+            />
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
+                  เข้าร่วมเฉพาะเป็นเกียรติในงาน
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-lotus-100 text-lotus-900">
+                  ผู้ติดตามได้สูงสุด 2 คน
+                </span>
+              </div>
+              <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                หัวหน้าหน่วยงานหรือผู้ที่ได้รับมอบหมายเข้าร่วมเป็นเกียรติในกิจกรรมสภากาแฟ พร้อมระบุผู้ติดตามได้ไม่เกิน 2 ท่าน
+              </p>
+            </div>
+          </label>
+
+          <!-- Option 2: ประสงค์สนับสนุนและเข้าร่วมงาน -->
+          <label class="choice-option flex items-start gap-3.5 p-4 rounded-xl border border-slate-200 cursor-pointer hover:border-lotus-300 hover:bg-lotus-50/50">
+            <input
+              type="radio"
+              name="participationType"
+              value="ประสงค์สนับสนุนและเข้าร่วมงาน"
+              class="mt-1 h-4 w-4 accent-[#83184B] shrink-0 cursor-pointer"
+            />
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
+                  ประสงค์สนับสนุนและเข้าร่วมงาน
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-100 text-gold-700">
+                  ผู้ติดตามได้สูงสุด 5 คน
+                </span>
+              </div>
+              <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                ร่วมสนับสนุนงบประมาณ (เงิน) / ซุ้มอาหาร / อื่นๆ พร้อมระบุผู้ติดตามได้ไม่เกิน 5 ท่าน
+              </p>
+            </div>
+          </label>
+        </div>
+
+        <p id="errParticipationType" class="hidden mt-2 text-xs sm:text-sm text-rose-700 font-medium">
+          กรุณาเลือกรูปแบบการตอบรับเข้าร่วมงาน
+        </p>
+      </section>
+
+      <!-- CARD B: ข้อมูลหน่วยงาน หัวหน้าหน่วยงาน / ผู้แทน และผู้ติดตาม -->
+      <section id="agencyInfoSection" class="form-card p-5 sm:p-6 space-y-5">
+        <div>
+          <h2 class="font-heading text-base sm:text-lg font-semibold text-lotus-950">
+            ข้อมูลหน่วยงาน และผู้เข้าร่วมกิจกรรม
+          </h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-600">
+            กรอกชื่อหน่วยงาน ชื่อหัวหน้าหน่วยงาน (หรือผู้ได้รับมอบหมายกรณีหัวหน้าติดภารกิจ) และรายชื่อผู้ติดตาม
+          </p>
+        </div>
+
+        <!-- ชื่อหน่วยงาน -->
+        <div>
+          <label for="agencyName" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+            ชื่อหน่วยงาน / สถานศึกษา / องค์กร <span class="text-rose-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="agencyName"
+            name="agencyName"
+            autocomplete="organization"
+            placeholder="เช่น สำนักงานศึกษาธิการจังหวัดอุบลราชธานี / โรงเรียน... / หน่วยงาน..."
+            class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+          />
+          <p id="errAgencyName" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+            กรุณาระบุชื่อหน่วยงาน
+          </p>
+        </div>
+
+        <!-- ชื่อหัวหน้าหน่วยงาน + ตำแหน่ง -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="headName" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              ชื่อ-สกุล หัวหน้าหน่วยงาน <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="text"
+              id="headName"
+              name="headName"
+              placeholder="เช่น นาย/นาง/นางสาว ..."
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+            />
+            <p id="errHeadName" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+              กรุณาระบุชื่อ-สกุล หัวหน้าหน่วยงาน
+            </p>
+          </div>
+
+          <div>
+            <label for="headPosition" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              ตำแหน่งหัวหน้าหน่วยงาน <span class="text-xs font-normal text-slate-500">(ถ้ามี)</span>
+            </label>
+            <input
+              type="text"
+              id="headPosition"
+              name="headPosition"
+              placeholder="เช่น ผู้อำนวยการ / ศึกษาธิการจังหวัด"
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+            />
+          </div>
+        </div>
+
+        <!-- การเข้าร่วมของหัวหน้าหน่วยงาน -->
+        <div class="pt-4 border-t border-slate-100">
+          <span class="block text-sm font-semibold text-lotus-950 mb-2">
+            การเข้าร่วมของหัวหน้าหน่วยงาน <span class="text-rose-600">*</span>
+          </span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <label class="choice-option flex items-center gap-2.5 px-3.5 py-3 rounded-xl border border-slate-200 cursor-pointer hover:border-lotus-300">
+              <input
+                type="radio"
+                name="headAttendance"
+                value="เข้าร่วมด้วยตนเอง"
+                checked
+                class="h-4 w-4 accent-[#83184B] shrink-0 cursor-pointer"
+              />
+              <span class="text-sm font-medium text-lotus-950">หัวหน้าหน่วยงานเข้าร่วมด้วยตนเอง</span>
+            </label>
+            <label class="choice-option flex items-center gap-2.5 px-3.5 py-3 rounded-xl border border-slate-200 cursor-pointer hover:border-lotus-300">
+              <input
+                type="radio"
+                name="headAttendance"
+                value="มอบหมายผู้แทนเข้าร่วม"
+                class="h-4 w-4 accent-[#83184B] shrink-0 cursor-pointer"
+              />
+              <span class="text-sm font-medium text-lotus-950">หัวหน้าติดภารกิจ (มอบหมายผู้แทน)</span>
+            </label>
+          </div>
+
+          <!-- ช่องผู้ที่ได้รับมอบหมาย (แสดงเมื่อเลือกมอบหมายผู้แทน) -->
+          <div id="delegateFields" class="hidden panel-reveal mt-3.5 pt-3.5 border-t border-dashed border-lotus-200 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="delegateName" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+                ชื่อ-สกุล ผู้ที่ได้รับมอบหมาย <span class="text-rose-600">*</span>
+              </label>
+              <input
+                type="text"
+                id="delegateName"
+                name="delegateName"
+                placeholder="กรอกชื่อ-นามสกุล ผู้ที่ได้รับมอบหมาย"
+                class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+              />
+              <p id="errDelegateName" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+                กรุณาระบุชื่อ-สกุล ผู้ที่ได้รับมอบหมาย
+              </p>
+            </div>
+            <div>
+              <label for="delegatePosition" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+                ตำแหน่ง ผู้ที่ได้รับมอบหมาย <span class="text-rose-600">*</span>
+              </label>
+              <input
+                type="text"
+                id="delegatePosition"
+                name="delegatePosition"
+                placeholder="เช่น รองผู้อำนวยการ / ผู้แทนหน่วยงาน"
+                class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+              />
+              <p id="errDelegatePosition" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+                กรุณาระบุตำแหน่ง ผู้ที่ได้รับมอบหมาย
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- รายชื่อผู้ติดตาม (2 คน สำหรับเป็นเกียรติ / 5 คน สำหรับสนับสนุน) -->
+        <div class="pt-4 border-t border-slate-100">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+            <div>
+              <h3 class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
+                รายชื่อผู้ติดตาม <span class="text-xs font-normal text-slate-500">(เว้นว่างได้หากไม่มี)</span>
+              </h3>
+              <p id="followerLimitHint" class="text-xs text-slate-600 mt-0.5">
+                กรุณาเลือกรูปแบบการตอบรับด้านบนเพื่อกำหนดจำนวนผู้ติดตาม (เป็นเกียรติสูงสุด 2 ท่าน / สนับสนุนสูงสุด 5 ท่าน)
+              </p>
+            </div>
+            <span id="followerLimitBadge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-lotus-100 text-lotus-900 tabular-nums">
+              สูงสุด 2 ท่าน
+            </span>
+          </div>
+
+          <div id="followersList" class="space-y-2.5">
+            <!-- Dynamic follower inputs rendered by JS (rows 1..2 or 1..5) -->
+          </div>
+        </div>
+      </section>
+
+      <!-- CARD C: รายละเอียดการสนับสนุน (แสดงเฉพาะเมื่อเลือก "ประสงค์สนับสนุนและเข้าร่วมงาน") -->
+      <section id="supportSection" class="hidden panel-reveal form-card p-5 sm:p-6 space-y-5">
+        <div>
+          <h2 class="font-heading text-base sm:text-lg font-semibold text-lotus-950">
+            รายละเอียดการสนับสนุนกิจกรรม <span class="text-rose-600">*</span>
+          </h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-600">
+            เลือกรูปแบบการสนับสนุนที่หน่วยงานของท่านประสงค์ร่วมดำเนินการ
+          </p>
+        </div>
+
+        <!-- Dropdown ประเภทการสนับสนุน -->
+        <div>
+          <label for="supportType" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+            ประเภทการสนับสนุน <span class="text-rose-600">*</span>
+          </label>
+          <select
+            id="supportType"
+            name="supportType"
+            class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 focus:border-lotus-700 transition cursor-pointer"
+          >
+            <option value="">-- กรุณาเลือกประเภทการสนับสนุน --</option>
+            <option value="สนับสนุนเงิน">สนับสนุนเงิน</option>
+            <option value="สนับสนุนซุ้มอาหาร">สนับสนุนซุ้มอาหาร</option>
+            <option value="อื่นๆ">อื่นๆ</option>
+          </select>
+          <p id="errSupportType" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+            กรุณาเลือกประเภทการสนับสนุน
+          </p>
+        </div>
+
+        <!-- BRANCH 1: สนับสนุนเงิน (จำนวนเงิน + QR Code ธิดาพร + แนบสลิป) -->
+        <div id="branchMoney" class="hidden panel-reveal space-y-5 pt-4 border-t border-lotus-100">
+          <!-- จำนวนเงิน -->
+          <div>
+            <label for="supportAmount" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              จำนวนเงินที่สนับสนุน (บาท) <span class="text-rose-600">*</span>
+            </label>
+            <div class="relative max-w-xs">
+              <input
+                type="number"
+                id="supportAmount"
+                name="supportAmount"
+                inputmode="decimal"
+                min="1"
+                step="any"
+                placeholder="เช่น 2000"
+                class="field-input w-full rounded-xl border border-slate-300 bg-white pl-3.5 pr-14 py-2.5 text-base font-medium text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition tabular-nums"
+              />
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-sm font-medium text-slate-500 pointer-events-none">
+                บาท
+              </span>
+            </div>
+            <p id="errSupportAmount" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+              กรุณาระบุจำนวนเงินที่สนับสนุนเป็นตัวเลขมากกว่า 0
+            </p>
+          </div>
+
+          <!-- QR Code พร้อมเพย์ ธิดาพร ตรีโยธา -->
+          <div class="rounded-xl border border-lotus-200 bg-lotus-50/75 p-4 sm:p-5">
+            <div class="flex flex-col sm:flex-row items-center gap-5">
+              <div class="shrink-0 bg-white p-2 rounded-xl border border-lotus-200 shadow-xs">
+                <img
+                  id="qrPromptPayImg"
+                  src="assets/qr-promptpay.jpg"
+                  alt="QR Code พร้อมเพย์ ชื่อบัญชี ธิดาพร ตรีโยธา"
+                  class="w-48 sm:w-52 h-auto rounded-lg block"
+                />
+              </div>
+              <div class="flex-1 text-center sm:text-left space-y-2">
+                <h3 class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
+                  สแกน QR Code พร้อมเพย์เพื่อโอนเงินสนับสนุน
+                </h3>
+                <p class="text-sm text-lotus-900 font-semibold">
+                  ชื่อบัญชี: <span class="underline decoration-gold-500 decoration-2 underline-offset-4">ธิดาพร ตรีโยธา</span>
+                </p>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  ท่านสามารถสแกน QR Code ผ่านแอปธนาคาร หรือกดบันทึกรูปภาพ QR Code ลงเครื่องเพื่อนำไปสแกนแล้วแนบไฟล์สลิปด้านล่าง
+                </p>
+                <div class="pt-1">
+                  <a
+                    href="assets/qr-promptpay.jpg"
+                    download="QR-PromptPay-ธิดาพร-ตรีโยธา-สภากาแฟ2570.jpg"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-lotus-900 text-white hover:bg-lotus-800 transition no-underline"
+                  >
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="7 10 12 15 17 10" />
+                      <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    <span>บันทึกรูป QR Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- แนบไฟล์สลิปการโอนเงิน -->
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <label for="slipFileInput" class="block text-sm font-semibold text-lotus-950">
+                แนบไฟล์สลิปแจ้งการโอนเงิน <span id="slipRequiredStar" class="text-rose-600">*</span>
+              </label>
+              <span class="text-xs text-slate-500">รองรับรูปภาพ JPG, PNG, WEBP หรือ PDF</span>
+            </div>
+
+            <input
+              type="file"
+              id="slipFileInput"
+              accept="image/*,.pdf"
+              class="hidden"
+            />
+
+            <div
+              id="slipDropzone"
+              onclick="document.getElementById('slipFileInput').click()"
+              class="rounded-xl border-2 border-dashed border-lotus-300 bg-lotus-50/40 hover:bg-lotus-50 px-4 py-5 text-center cursor-pointer transition"
+            >
+              <div id="slipEmptyPrompt" class="space-y-2">
+                <div class="w-10 h-10 mx-auto rounded-full bg-lotus-100 text-lotus-900 flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="17 8 12 3 7 8" />
+                    <line x1="12" y1="3" x2="12" y2="15" />
+                  </svg>
+                </div>
+                <p class="text-sm font-semibold text-lotus-900">
+                  คลิกเพื่อเลือกไฟล์สลิปการโอนเงิน (หรือลากไฟล์มาวางที่นี่)
+                </p>
+                <p class="text-xs text-slate-500">
+                  ระบบปรับขนาดรูปภาพอัตโนมัติเพื่อให้อัปโหลดลง Google Drive ได้รวดเร็วและไม่เกิด Error
+                </p>
+              </div>
+
+              <!-- Preview when file selected -->
+              <div id="slipPreviewArea" class="hidden flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
+                <div class="flex items-center gap-3 min-w-0">
+                  <img
+                    id="slipPreviewImg"
+                    src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+                    alt="ตัวอย่างสลิปการโอนเงิน"
+                    class="hidden w-16 h-16 rounded-lg object-cover border border-slate-200 bg-white shrink-0"
+                  />
+                  <div
+                    id="slipPreviewPdfBadge"
+                    class="hidden w-14 h-14 rounded-lg bg-rose-100 text-rose-800 font-heading font-bold text-xs flex items-center justify-center shrink-0"
+                  >
+                    PDF
+                  </div>
+                  <div class="min-w-0">
+                    <p id="slipFileNameDisplay" class="text-sm font-semibold text-lotus-950 truncate"></p>
+                    <p id="slipFileMetaDisplay" class="text-xs text-emerald-700 font-medium mt-0.5"></p>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onclick="event.stopPropagation(); clearSlipSelection();"
+                  class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-rose-200 text-rose-700 hover:bg-rose-50 transition cursor-pointer"
+                >
+                  เปลี่ยน / ลบไฟล์
+                </button>
+              </div>
+            </div>
+
+            <label class="mt-2.5 inline-flex items-center gap-2 text-xs sm:text-sm text-slate-600 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                id="payLaterCheck"
+                class="h-4 w-4 rounded accent-[#83184B] cursor-pointer"
+              />
+              <span>ยังไม่ได้โอนเงินในขณะนี้ (ขอแจ้งความประสงค์ไว้ก่อนและส่งสลิปภายหลัง)</span>
+            </label>
+
+            <p id="errSlipFile" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+              กรุณาแนบไฟล์สลิปการโอนเงิน หรือติ๊กเลือก "ส่งสลิปภายหลัง"
+            </p>
+          </div>
+        </div>
+
+        <!-- BRANCH 2: สนับสนุนซุ้มอาหาร -->
+        <div id="branchFood" class="hidden panel-reveal space-y-4 pt-4 border-t border-lotus-100">
+          <!-- กล่องหมายเหตุสำคัญ จำนวน 300 ชุด พร้อมภาชนะใส่อาหาร -->
+          <div class="rounded-xl border border-gold-400/70 bg-gold-50 px-4 py-3.5 flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-600 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+            <div class="text-sm text-lotus-950 leading-relaxed">
+              <p class="font-heading font-semibold text-lotus-950">
+                หมายเหตุสำหรับซุ้มอาหาร: จำนวน 300 ชุด พร้อมภาชนะใส่อาหาร
+              </p>
+              <p class="text-xs sm:text-sm text-slate-700 mt-0.5">
+                ขอความอนุเคราะห์จัดเตรียมอาหารจำนวน <strong>300 ชุด พร้อมภาชนะใส่อาหาร</strong> (ระบบจะบันทึกหมายเหตุนี้ควบคู่กับรายการอาหารของท่านโดยอัตโนมัติ)
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <label for="foodItemDetail" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              ระบุรายการอาหารที่ประสงค์สนับสนุน <span class="text-rose-600">*</span>
+            </label>
+            <textarea
+              id="foodItemDetail"
+              name="foodItemDetail"
+              rows="3"
+              placeholder="เช่น ก๋วยจั๊บอุบล, ข้าวราดแกง, ส้มตำ-ไก่ย่าง, ข้าวเหนียวหมูปิ้ง, ขนมไทย ฯลฯ"
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition resize-y"
+            ></textarea>
+            <p id="errFoodItemDetail" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+              กรุณาระบุรายการอาหารที่ประสงค์สนับสนุน
+            </p>
+          </div>
+        </div>
+
+        <!-- BRANCH 3: อื่นๆ -->
+        <div id="branchOther" class="hidden panel-reveal pt-4 border-t border-lotus-100">
+          <label for="otherSupportDetail" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+            ระบุรายละเอียดสิ่งที่ประสงค์สนับสนุน <span class="text-rose-600">*</span>
+          </label>
+          <textarea
+            id="otherSupportDetail"
+            name="otherSupportDetail"
+            rows="3"
+            placeholder="เช่น น้ำดื่ม, เครื่องดื่มสมุนไพร, ผลไม้, ของที่ระลึก, การแสดง, อุปกรณ์จัดงาน ฯลฯ"
+            class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition resize-y"
+          ></textarea>
+          <p id="errOtherSupportDetail" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+            กรุณาระบุรายละเอียดสิ่งที่ประสงค์สนับสนุน
+          </p>
+        </div>
+      </section>
+
+      <!-- CARD D: ข้อมูลผู้ประสานงาน (บังคับกรอกทุกประเภทการตอบรับ) -->
+      <section class="form-card p-5 sm:p-6 space-y-4">
+        <div>
+          <h2 class="font-heading text-base sm:text-lg font-semibold text-lotus-950">
+            ข้อมูลผู้ประสานงาน <span class="text-rose-600">*</span>
+          </h2>
+          <p class="mt-1 text-xs sm:text-sm text-slate-600">
+            จำเป็นต้องกรอกทุกประเภทการตอบรับ เพื่อความสะดวกในการประสานงานจัดเตรียมสถานที่และต้อนรับ
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="coordinatorName" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              ชื่อ-สกุล ผู้ประสานงาน <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="text"
+              id="coordinatorName"
+              name="coordinatorName"
+              autocomplete="name"
+              placeholder="กรอกชื่อ-นามสกุล ผู้ประสานงาน"
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+            />
+            <p id="errCoordinatorName" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+              กรุณาระบุชื่อ-สกุล ผู้ประสานงาน
+            </p>
+          </div>
+
+          <div>
+            <label for="coordinatorPosition" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              ตำแหน่ง ผู้ประสานงาน <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="text"
+              id="coordinatorPosition"
+              name="coordinatorPosition"
+              placeholder="เช่น นักจัดการงานทั่วไป / ครู / เจ้าหน้าที่..."
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+            />
+            <p id="errCoordinatorPosition" class="hidden mt-1.5 text-xs text-rose-700 font-medium">
+              กรุณาระบุตำแหน่ง ผู้ประสานงาน
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="coordinatorPhone" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              เบอร์โทรศัพท์ติดต่อ <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="tel"
+              id="coordinatorPhone"
+              name="coordinatorPhone"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="เช่น 0812345678 หรือ 045123456"
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition tabular-nums"
+            />
+            <p class="mt-1 text-xs text-slate-500">กรอกตัวเลข 9–10 หลัก (ไม่มีหรือมีขีดคั่นก็ได้)</p>
+            <p id="errCoordinatorPhone" class="hidden mt-1 text-xs text-rose-700 font-medium">
+              กรุณาระบุเบอร์โทรศัพท์ 9–10 หลักให้ถูกต้อง
+            </p>
+          </div>
+
+          <div>
+            <label for="additionalNote" class="block text-sm font-semibold text-lotus-950 mb-1.5">
+              หมายเหตุเพิ่มเติม <span class="text-xs font-normal text-slate-500">(ถ้ามี)</span>
+            </label>
+            <input
+              type="text"
+              id="additionalNote"
+              name="additionalNote"
+              placeholder="ข้อความเพิ่มเติมถึงคณะผู้จัดงาน"
+              class="field-input w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- SUBMIT BAR (Google Forms Clean Footer Bar) -->
+      <div class="no-print flex flex-col-reverse sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-1">
+        <button
+          type="button"
+          onclick="confirmResetForm()"
+          class="px-4 py-2.5 rounded-xl text-sm font-medium text-lotus-900 hover:bg-lotus-100 transition cursor-pointer text-center"
+        >
+          ล้างแบบฟอร์ม
+        </button>
+
+        <button
+          type="submit"
+          id="submitBtn"
+          class="inline-flex items-center justify-center gap-2 rounded-xl bg-lotus-900 hover:bg-lotus-800 active:bg-lotus-950 disabled:bg-slate-300 disabled:text-slate-600 disabled:cursor-not-allowed text-white font-heading font-medium text-base px-8 py-3 shadow-sm transition cursor-pointer"
+        >
+          <svg id="submitSpinner" class="hidden w-5 h-5 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
+          </svg>
+          <svg id="submitSendIcon" class="w-5 h-5 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 2 11 13" />
+            <path d="m22 2-7 20-4-9-9-4 20-7z" />
+          </svg>
+          <span id="submitBtnText">ส่งแบบตอบรับการเข้าร่วมงาน</span>
+        </button>
+      </div>
+    </form>
+
+    <!-- =========================================================
+         4. SUCCESS RECEIPT VIEW (Shown after successful submit)
+         ========================================================= -->
+    <section id="receiptSection" class="hidden panel-reveal form-card-flush overflow-hidden border-t-[6px] border-t-emerald-600">
+      <div class="p-6 sm:p-8">
+        <div class="flex items-start gap-3.5">
+          <div class="w-11 h-11 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="font-heading text-xl sm:text-2xl font-bold text-lotus-950">
+              บันทึกแบบตอบรับเรียบร้อยแล้ว
+            </h2>
+            <p class="mt-1 text-sm text-slate-600">
+              สำนักงานศึกษาธิการจังหวัดอุบลราชธานี ขอขอบพระคุณหน่วยงานของท่านที่ตอบรับเข้าร่วมกิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570
+            </p>
+          </div>
+        </div>
+
+        <dl id="receiptDetails" class="mt-6 rounded-xl border border-lotus-200 bg-lotus-50/60 p-4 sm:p-5 text-sm divide-y divide-lotus-100">
+          <!-- Populated dynamically -->
+        </dl>
+
+        <p class="mt-4 text-xs text-slate-500">
+          ท่านสามารถบันทึกภาพหน้าจอหรือกดสั่งพิมพ์หน้านี้ไว้เป็นหลักฐานการตอบรับ
+        </p>
+
+        <div class="no-print mt-5 flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onclick="window.print()"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-white border border-lotus-300 text-lotus-900 hover:bg-lotus-50 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" />
+              <rect x="6" y="14" width="12" height="8" rx="1" />
+            </svg>
+            <span>พิมพ์ / บันทึกหลักฐาน</span>
+          </button>
+          <button
+            type="button"
+            onclick="startNewResponse()"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-lotus-900 text-white hover:bg-lotus-800 transition cursor-pointer"
+          >
+            ส่งแบบตอบรับเพิ่มอีก 1 หน่วยงาน
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. LIVE PUBLIC SUMMARY VIEW (Non-sensitive overview)
+         ========================================================= -->
+    <section id="summarySection" class="hidden panel-reveal space-y-4">
+      <div class="form-card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-heading text-base sm:text-lg font-semibold text-lotus-950">
+              สรุปหน่วยงานที่ตอบรับเข้าร่วมงาน
+            </h2>
+            <p id="summaryUpdatedAt" class="text-xs text-slate-500 mt-0.5 tabular-nums">
+              กำลังโหลดข้อมูล...
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="loadPublicSummary(true)"
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-lotus-50 border border-lotus-200 text-lotus-900 hover:bg-lotus-100 transition cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+              <path d="M21 3v5h-5" />
+            </svg>
+            <span>รีเฟรช</span>
+          </button>
+        </div>
+
+        <!-- Compact Metrics Bar -->
+        <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+          <div class="rounded-xl bg-lotus-50 border border-lotus-100 px-3 py-3">
+            <div class="text-xs text-slate-600">ตอบรับแล้ว</div>
+            <div id="sumTotalAgencies" class="font-heading text-xl font-bold text-lotus-900 mt-0.5 tabular-nums">0</div>
+            <div class="text-[11px] text-slate-500">หน่วยงาน</div>
+          </div>
+          <div class="rounded-xl bg-lotus-50 border border-lotus-100 px-3 py-3">
+            <div class="text-xs text-slate-600">เป็นเกียรติ</div>
+            <div id="sumHonorOnly" class="font-heading text-xl font-bold text-lotus-900 mt-0.5 tabular-nums">0</div>
+            <div class="text-[11px] text-slate-500">หน่วยงาน</div>
+          </div>
+          <div class="rounded-xl bg-gold-50 border border-gold-400/40 px-3 py-3">
+            <div class="text-xs text-slate-600">ร่วมสนับสนุน</div>
+            <div id="sumSupport" class="font-heading text-xl font-bold text-gold-700 mt-0.5 tabular-nums">0</div>
+            <div class="text-[11px] text-slate-500">หน่วยงาน</div>
+          </div>
+          <div class="rounded-xl bg-emerald-50 border border-emerald-200 px-3 py-3">
+            <div class="text-xs text-emerald-900">ผู้เข้าร่วมรวม</div>
+            <div id="sumAttendees" class="font-heading text-xl font-bold text-emerald-800 mt-0.5 tabular-nums">0</div>
+            <div class="text-[11px] text-emerald-700">คน</div>
+          </div>
+        </div>
+
+        <!-- Search Box -->
+        <div class="mt-4 relative">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <input
+            type="search"
+            id="summarySearchInput"
+            oninput="renderSummaryTable()"
+            placeholder="ค้นหาชื่อหน่วยงาน หรือประเภทการสนับสนุน..."
+            class="field-input w-full rounded-xl border border-slate-300 bg-white pl-10 pr-3.5 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition"
+          />
+        </div>
+
+        <!-- Responses List -->
+        <div id="summaryListWrap" class="mt-4 divide-y divide-slate-100 border-t border-slate-100">
+          <p class="py-8 text-center text-sm text-slate-500">ยังไม่มีข้อมูลการตอบรับ</p>
+        </div>
+
+        <p class="mt-4 text-xs text-slate-500">
+          หมายเหตุ: หน้านี้แสดงเฉพาะข้อมูลสรุปสาธารณะ ไม่แสดงเบอร์โทรศัพท์และเอกสารสลิปส่วนตัว (ข้อมูลฉบับเต็มบันทึกไว้ใน Google Sheets และ Google Drive ของผู้จัดงาน)
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Institutional Footer -->
+  <footer class="no-print mt-auto border-t border-lotus-200/70 bg-white/85 py-4 px-4 text-center text-xs sm:text-sm text-slate-600">
+    สำนักงานศึกษาธิการจังหวัดอุบลราชธานี — กิจกรรมสภากาแฟ ประจำปี 2570 ครั้งที่ 1/2570
+  </footer>
+
+  <script>
+    /**
+     * ========================================================================
+     * การตั้งค่าเชื่อมต่อ Google Apps Script (สำคัญสำหรับ GitHub Pages)
+     * ========================================================================
+     * ให้นำ Web App URL (ลงท้ายด้วย /exec) ที่ได้จากการ Deploy ไฟล์ Code.gs
+     * มาใส่ในช่องเครื่องหมายคำพูดด้านล่าง เช่น:
+     * const GAS_API_URL = 'https://script.google.com/macros/s/AKfycb.../exec';
+     */
+    const GAS_API_URL = 'https://script.google.com/macros/s/AKfycbwAVjuNY58jSp6COrnWx6vigNVlEq2g-eZEINmpMhYdJrFdbcSIwPywaEvR19PiFfuCmg/exec';
+
+    const TYPE_HONOR_ONLY = 'เข้าร่วมเฉพาะเป็นเกียรติในงาน';
+    const TYPE_SUPPORT = 'ประสงค์สนับสนุนและเข้าร่วมงาน';
+    const SUPPORT_MONEY = 'สนับสนุนเงิน';
+    const SUPPORT_FOOD = 'สนับสนุนซุ้มอาหาร';
+    const SUPPORT_OTHER = 'อื่นๆ';
+    const FOOD_BOOTH_NOTE = 'จำนวน 300 ชุด พร้อมภาชนะใส่อาหาร';
+
+    const state = {
+      isSubmitting: false,
+      slipPayload: null,
+      followerValues: {},
+      summaryItems: [],
+      summaryStats: {
+        totalAgencies: 0,
+        honorOnlyCount: 0,
+        supportCount: 0,
+        totalAttendees: 0
+      },
+      summaryUpdatedAt: ''
+    };
+
+    function isGasEmbedded() {
+      return typeof google !== 'undefined' && google.script && google.script.run;
+    }
+
+    function isPreviewMode() {
+      return !isGasEmbedded() && (!GAS_API_URL || GAS_API_URL.trim() === '');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatBaht(val) {
+      if (val === null || val === undefined || val === '') return '';
+      const num = Number(String(val).replace(/[,\s]/g, ''));
+      if (isNaN(num)) return String(val);
+      return num.toLocaleString('th-TH', { maximumFractionDigits: 2 }) + ' บาท';
+    }
+
+    function formatFileSize(bytes) {
+      if (!bytes) return '0 KB';
+      if (bytes < 1024 * 1024) return Math.max(1, Math.round(bytes / 1024)) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+    }
+
+    /**
+     * สลับหน้าฟอร์ม <-> หน้าสรุปหน่วยงานที่ตอบรับแล้ว
+     */
+    function switchView(viewName) {
+      const formEl = document.getElementById('rsvpForm');
+      const receiptEl = document.getElementById('receiptSection');
+      const summaryEl = document.getElementById('summarySection');
+      const tabForm = document.getElementById('tabFormBtn');
+      const tabSum = document.getElementById('tabSummaryBtn');
+
+      if (viewName === 'summary') {
+        formEl.classList.add('hidden');
+        receiptEl.classList.add('hidden');
+        summaryEl.classList.remove('hidden');
+        tabForm.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-lotus-900 hover:bg-lotus-100 transition cursor-pointer';
+        tabSum.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-lotus-900 text-white transition cursor-pointer tabular-nums';
+        tabForm.setAttribute('aria-selected', 'false');
+        tabSum.setAttribute('aria-selected', 'true');
+        loadPublicSummary(false);
+      } else {
+        summaryEl.classList.add('hidden');
+        receiptEl.classList.add('hidden');
+        formEl.classList.remove('hidden');
+        tabForm.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-lotus-900 text-white transition cursor-pointer';
+        tabSum.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-lotus-900 hover:bg-lotus-100 transition cursor-pointer tabular-nums';
+        tabForm.setAttribute('aria-selected', 'true');
+        tabSum.setAttribute('aria-selected', 'false');
+      }
+    }
+
+    /**
+     * บันทึกค่าที่พิมพ์ค้างไว้ในช่องผู้ติดตามก่อน Re-render เพื่อไม่ให้ข้อมูลหายเวลาสลับตัวเลือก
+     */
+    function snapshotFollowerInputs() {
+      for (let i = 1; i <= 5; i++) {
+        const nameEl = document.getElementById('followerName_' + i);
+        const posEl = document.getElementById('followerPos_' + i);
+        if (nameEl || posEl) {
+          state.followerValues[i] = {
+            name: nameEl ? nameEl.value : '',
+            position: posEl ? posEl.value : ''
+          };
+        }
+      }
+    }
+
+    /**
+     * สร้างช่องกรอกรายชื่อผู้ติดตามตามสิทธิ์ (2 คน หรือ 5 คน)
+     */
+    function renderFollowerRows(maxCount) {
+      snapshotFollowerInputs();
+      const container = document.getElementById('followersList');
+      const rows = [];
+
+      for (let i = 1; i <= maxCount; i++) {
+        const saved = state.followerValues[i] || { name: '', position: '' };
+        rows.push(
+          '<div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-center py-2.5 ' + (i > 1 ? 'border-t border-slate-100' : '') + '">' +
+            '<div class="sm:col-span-2 text-xs sm:text-sm font-semibold text-lotus-900">ผู้ติดตามคนที่ ' + i + '</div>' +
+            '<div class="sm:col-span-5">' +
+              '<input type="text" id="followerName_' + i + '" value="' + escapeHtml(saved.name) + '" placeholder="ชื่อ-สกุล ผู้ติดตามคนที่ ' + i + '" ' +
+              'class="field-input w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition" />' +
+            '</div>' +
+            '<div class="sm:col-span-5">' +
+              '<input type="text" id="followerPos_' + i + '" value="' + escapeHtml(saved.position) + '" placeholder="ตำแหน่ง (ถ้ามี)" ' +
+              'class="field-input w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-lotus-700 transition" />' +
+            '</div>' +
+          '</div>'
+        );
+      }
+
+      container.innerHTML = rows.join('');
+    }
+
+    /**
+     * อัปเดต UI ตามประเภทการตอบรับ (เป็นเกียรติ = 2 คน / สนับสนุน = 5 คน + ส่วนสนับสนุน)
+     */
+    function handleParticipationTypeChange() {
+      const checked = document.querySelector('input[name="participationType"]:checked');
+      const val = checked ? checked.value : '';
+      const supportSection = document.getElementById('supportSection');
+      const badge = document.getElementById('followerLimitBadge');
+      const hint = document.getElementById('followerLimitHint');
+
+      clearError('errParticipationType');
+
+      if (val === TYPE_SUPPORT) {
+        supportSection.classList.remove('hidden');
+        badge.textContent = 'สูงสุด 5 ท่าน';
+        badge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-gold-100 text-gold-700 tabular-nums';
+        hint.textContent = 'สำหรับหน่วยงานที่ร่วมสนับสนุน สามารถระบุผู้ติดตามได้สูงสุด 5 ท่าน';
+        renderFollowerRows(5);
+      } else {
+        supportSection.classList.add('hidden');
+        badge.textContent = 'สูงสุด 2 ท่าน';
+        badge.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-lotus-100 text-lotus-900 tabular-nums';
+        hint.textContent = val === TYPE_HONOR_ONLY
+          ? 'สำหรับหน่วยงานที่เข้าร่วมเฉพาะเป็นเกียรติ สามารถระบุผู้ติดตามได้สูงสุด 2 ท่าน'
+          : 'ระบุผู้ติดตามได้ตามรูปแบบการเข้าร่วม (เป็นเกียรติสูงสุด 2 ท่าน / สนับสนุนสูงสุด 5 ท่าน)';
+        renderFollowerRows(2);
+      }
+    }
+
+    /**
+     * สลับแสดงช่องผู้ที่ได้รับมอบหมายเมื่อหัวหน้าหน่วยงานติดภารกิจ
+     */
+    function handleHeadAttendanceChange() {
+      const checked = document.querySelector('input[name="headAttendance"]:checked');
+      const isDelegate = checked && checked.value === 'มอบหมายผู้แทนเข้าร่วม';
+      const delegateBox = document.getElementById('delegateFields');
+      if (isDelegate) {
+        delegateBox.classList.remove('hidden');
+      } else {
+        delegateBox.classList.add('hidden');
+        clearError('errDelegateName', 'delegateName');
+        clearError('errDelegatePosition', 'delegatePosition');
+      }
+    }
+
+    /**
+     * สลับแสดงรายละเอียดตาม Dropdown ประเภทการสนับสนุน
+     */
+    function handleSupportTypeChange() {
+      const val = document.getElementById('supportType').value;
+      const bMoney = document.getElementById('branchMoney');
+      const bFood = document.getElementById('branchFood');
+      const bOther = document.getElementById('branchOther');
+
+      clearError('errSupportType', 'supportType');
+      bMoney.classList.add('hidden');
+      bFood.classList.add('hidden');
+      bOther.classList.add('hidden');
+
+      if (val === SUPPORT_MONEY) {
+        bMoney.classList.remove('hidden');
+      } else if (val === SUPPORT_FOOD) {
+        bFood.classList.remove('hidden');
+      } else if (val === SUPPORT_OTHER) {
+        bOther.classList.remove('hidden');
+      }
+    }
+
+    /**
+     * ย่อขนาดรูปสลิปฝั่ง Browser ด้วย Canvas เพื่อให้ไฟล์มีขนาดกะทัดรัด (< 350 KB)
+     * ป้องกัน Error จากการส่ง Base64 ขนาดใหญ่เกินไปเข้า Google Apps Script
+     */
+    function compressAndPrepareSlip(file) {
+      return new Promise(function (resolve, reject) {
+        if (!file) {
+          reject(new Error('ไม่พบไฟล์ที่เลือก'));
+          return;
+        }
+
+        const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name || '');
+        const isImage = (file.type && file.type.indexOf('image/') === 0) || /\.(jpe?g|png|webp|gif|jfif)$/i.test(file.name || '');
+
+        if (!isPdf && !isImage) {
+          reject(new Error('กรุณาเลือกไฟล์รูปภาพ (JPG, PNG, WEBP) หรือไฟล์ PDF เท่านั้น'));
+          return;
+        }
+
+        if (isPdf) {
+          if (file.size > 5 * 1024 * 1024) {
+            reject(new Error('ไฟล์ PDF มีขนาดเกิน 5 MB กรุณาเลือกไฟล์ที่ขนาดเล็กลง'));
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            const dataUrl = String(ev.target.result || '');
+            const base64 = dataUrl.split(',')[1] || '';
+            resolve({
+              base64: base64,
+              mimeType: 'application/pdf',
+              fileName: file.name || 'slip.pdf',
+              previewUrl: '',
+              sizeBytes: file.size
+            });
+          };
+          reader.onerror = function () { reject(new Error('ไม่สามารถอ่านไฟล์ PDF ได้')); };
+          reader.readAsDataURL(file);
+          return;
+        }
+
+        // รูปภาพ: อ่านและย่อขนาดหากกว้าง/สูงเกิน 1400px
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          const originalDataUrl = String(ev.target.result || '');
+          const img = new Image();
+          img.onload = function () {
+            try {
+              const maxSide = 1400;
+              let w = img.width;
+              let h = img.height;
+              if (w > maxSide || h > maxSide) {
+                if (w >= h) {
+                  h = Math.round((h * maxSide) / w);
+                  w = maxSide;
+                } else {
+                  w = Math.round((w * maxSide) / h);
+                  h = maxSide;
+                }
+              }
+              const canvas = document.createElement('canvas');
+              canvas.width = w;
+              canvas.height = h;
+              const ctx = canvas.getContext('2d');
+              ctx.fillStyle = '#FFFFFF';
+              ctx.fillRect(0, 0, w, h);
+              ctx.drawImage(img, 0, 0, w, h);
+
+              const compressedUrl = canvas.toDataURL('image/jpeg', 0.82);
+              const base64 = compressedUrl.split(',')[1] || '';
+              const approxBytes = Math.round((base64.length * 3) / 4);
+
+              resolve({
+                base64: base64,
+                mimeType: 'image/jpeg',
+                fileName: (file.name || 'slip.jpg').replace(/\.[^.]+$/, '') + '.jpg',
+                previewUrl: compressedUrl,
+                sizeBytes: approxBytes
+              });
+            } catch (canvasErr) {
+              // Fallback ใช้ไฟล์เดิมหาก Canvas ใช้งานไม่ได้
+              const fallbackBase64 = originalDataUrl.split(',')[1] || '';
+              resolve({
+                base64: fallbackBase64,
+                mimeType: file.type || 'image/jpeg',
+                fileName: file.name || 'slip.jpg',
+                previewUrl: originalDataUrl,
+                sizeBytes: file.size
+              });
+            }
+          };
+          img.onerror = function () {
+            reject(new Error('ไฟล์รูปภาพไม่สมบูรณ์หรือเบราว์เซอร์ไม่รองรับไฟล์ชนิดนี้ กรุณาบันทึกเป็น JPG/PNG แล้วลองใหม่'));
+          };
+          img.src = originalDataUrl;
+        };
+        reader.onerror = function () { reject(new Error('ไม่สามารถอ่านไฟล์รูปภาพได้')); };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleSlipFileSelected(file) {
+      if (!file) return;
+      clearError('errSlipFile');
+
+      try {
+        const prepared = await compressAndPrepareSlip(file);
+        state.slipPayload = prepared;
+
+        document.getElementById('slipEmptyPrompt').classList.add('hidden');
+        document.getElementById('slipPreviewArea').classList.remove('hidden');
+        document.getElementById('slipFileNameDisplay').textContent = prepared.fileName;
+        document.getElementById('slipFileMetaDisplay').textContent =
+          'พร้อมอัปโหลดลง Google Drive (' + formatFileSize(prepared.sizeBytes) + ')';
+
+        const imgEl = document.getElementById('slipPreviewImg');
+        const pdfEl = document.getElementById('slipPreviewPdfBadge');
+        if (prepared.previewUrl) {
+          imgEl.src = prepared.previewUrl;
+          imgEl.classList.remove('hidden');
+          pdfEl.classList.add('hidden');
+        } else {
+          imgEl.src = '';
+          imgEl.classList.add('hidden');
+          pdfEl.classList.remove('hidden');
+        }
+
+        // หากเลือกแนบสลิปแล้ว ให้ยกเลิกติ๊ก "ส่งสลิปภายหลัง" อัตโนมัติ
+        document.getElementById('payLaterCheck').checked = false;
+        updatePayLaterVisual();
+      } catch (err) {
+        clearSlipSelection();
+        showError('errSlipFile', null, err.message);
+      }
+    }
+
+    function clearSlipSelection() {
+      state.slipPayload = null;
+      const input = document.getElementById('slipFileInput');
+      if (input) input.value = '';
+      document.getElementById('slipEmptyPrompt').classList.remove('hidden');
+      document.getElementById('slipPreviewArea').classList.add('hidden');
+      document.getElementById('slipPreviewImg').src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+      document.getElementById('slipPreviewImg').classList.add('hidden');
+      document.getElementById('slipPreviewPdfBadge').classList.add('hidden');
+    }
+
+    function updatePayLaterVisual() {
+      const payLater = document.getElementById('payLaterCheck').checked;
+      const star = document.getElementById('slipRequiredStar');
+      if (star) {
+        star.classList.toggle('hidden', payLater);
+      }
+      if (payLater) {
+        clearError('errSlipFile');
+      }
+    }
+
+    function showError(errId, inputId, customMessage) {
+      const errEl = document.getElementById(errId);
+      if (errEl) {
+        if (customMessage) errEl.textContent = customMessage;
+        errEl.classList.remove('hidden');
+      }
+      if (inputId) {
+        const inputEl = document.getElementById(inputId);
+        if (inputEl) inputEl.classList.add('field-invalid');
+      }
+    }
+
+    function clearError(errId, inputId) {
+      const errEl = document.getElementById(errId);
+      if (errEl) errEl.classList.add('hidden');
+      if (inputId) {
+        const inputEl = document.getElementById(inputId);
+        if (inputEl) inputEl.classList.remove('field-invalid');
+      }
+    }
+
+    function clearAllErrors() {
+      document.querySelectorAll('[id^="err"]').forEach(function (el) {
+        el.classList.add('hidden');
+      });
+      document.querySelectorAll('.field-invalid').forEach(function (el) {
+        el.classList.remove('field-invalid');
+      });
+    }
+
+    function setSubmitting(loading, labelText) {
+      state.isSubmitting = loading;
+      const btn = document.getElementById('submitBtn');
+      const spinner = document.getElementById('submitSpinner');
+      const sendIcon = document.getElementById('submitSendIcon');
+      const textEl = document.getElementById('submitBtnText');
+
+      btn.disabled = loading;
+      spinner.classList.toggle('hidden', !loading);
+      sendIcon.classList.toggle('hidden', loading);
+      textEl.textContent = loading
+        ? (labelText || 'กำลังบันทึกข้อมูล...')
+        : 'ส่งแบบตอบรับการเข้าร่วมงาน';
+    }
+
+    /**
+     * ส่งข้อมูลไปยัง Google Apps Script (รองรับทั้ง GitHub Pages CORS-safe POST และ GAS HtmlService)
+     */
+    async function callBackendSubmit(payload) {
+      if (isGasEmbedded()) {
+        return new Promise(function (resolve, reject) {
+          google.script.run
+            .withSuccessHandler(resolve)
+            .withFailureHandler(reject)
+            .submitRsvp(payload);
+        });
+      }
+
+      if (isPreviewMode()) {
+        // จำลองการตอบรับในโหมดทดสอบหน้าเว็บ
+        await new Promise(function (r) { setTimeout(r, 650); });
+        const mockSeq = String(state.summaryItems.length + 1).padStart(3, '0');
+        const nowStr = new Date().toLocaleString('th-TH');
+        const validFollowers = (payload.followers || []).filter(function (f) { return f.name; });
+        const totalAtt = 1 + validFollowers.length;
+        const isSup = payload.participationType === TYPE_SUPPORT;
+        let detailText = '-';
+        let slipStatus = '-';
+        if (isSup) {
+          if (payload.supportType === SUPPORT_MONEY) {
+            detailText = 'สนับสนุนเงิน จำนวน ' + Number(payload.supportAmount).toLocaleString('th-TH') + ' บาท';
+            slipStatus = payload.slipFile ? 'แนบสลิปแล้ว' : 'รอส่งสลิปภายหลัง';
+          } else if (payload.supportType === SUPPORT_FOOD) {
+            detailText = payload.foodItemDetail + ' [หมายเหตุ: ' + FOOD_BOOTH_NOTE + ']';
+          } else {
+            detailText = payload.otherSupportDetail;
+          }
+        }
+        const receipt = {
+          responseId: 'PREVIEW-' + mockSeq,
+          timestamp: nowStr,
+          participationType: payload.participationType,
+          agencyName: payload.agencyName,
+          headName: payload.headName,
+          headAttendance: payload.headAttendance,
+          delegateName: payload.delegateName,
+          followerCount: validFollowers.length,
+          totalAttendees: totalAtt,
+          supportType: isSup ? payload.supportType : '-',
+          supportAmount: payload.supportAmount || '',
+          supportDetail: detailText,
+          slipStatus: slipStatus,
+          hasSlip: Boolean(payload.slipFile),
+          coordinatorName: payload.coordinatorName,
+          coordinatorPosition: payload.coordinatorPosition
+        };
+        state.summaryItems.unshift({
+          responseId: receipt.responseId,
+          timestamp: nowStr,
+          agencyName: receipt.agencyName,
+          participationType: receipt.participationType,
+          supportType: receipt.supportType,
+          supportDetail: receipt.supportType === SUPPORT_MONEY ? SUPPORT_MONEY : receipt.supportDetail,
+          totalAttendees: receipt.totalAttendees,
+          slipStatus: receipt.slipStatus
+        });
+        state.summaryStats.totalAgencies++;
+        state.summaryStats.totalAttendees += totalAtt;
+        if (isSup) state.summaryStats.supportCount++;
+        else state.summaryStats.honorOnlyCount++;
+        state.summaryUpdatedAt = 'โหมดทดสอบหน้าเว็บ';
+        updateSummaryMetricsUI();
+        return { success: true, isPreview: true, receipt: receipt };
+      }
+
+      const controller = new AbortController();
+      const timeoutId = setTimeout(function () { controller.abort(); }, 45000);
+
+      try {
+        // ใช้ text/plain;charset=utf-8 เพื่อหลีกเลี่ยง CORS Preflight (OPTIONS) ของ Google Apps Script
+        const response = await fetch(GAS_API_URL.trim(), {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          redirect: 'follow',
+          body: JSON.stringify(Object.assign({ action: 'submitRsvp' }, payload)),
+          signal: controller.signal
+        });
+
+        const rawText = await response.text();
+        let parsed;
+        try {
+          parsed = JSON.parse(rawText);
+        } catch (parseErr) {
+          throw new Error(
+            'การเชื่อมต่อ Google Apps Script ติดสิทธิ์การเข้าถึง กรุณาตรวจสอบว่า Deploy เว็บแอปโดยตั้งค่า "ดำเนินการในฐานะ: ฉัน" และ "ผู้ที่มีสิทธิ์เข้าถึง: ทุกคน"'
+          );
+        }
+        return parsed;
+      } catch (err) {
+        if (err && err.name === 'AbortError') {
+          throw new Error('การเชื่อมต่อใช้เวลานานเกินกำหนด กรุณาตรวจสอบสัญญาณอินเทอร์เน็ตแล้วลองส่งใหม่อีกครั้ง');
+        }
+        throw err;
+      } finally {
+        clearTimeout(timeoutId);
+      }
+    }
+
+    /**
+     * โหลดข้อมูลสรุปสาธารณะ
+     */
+    async function loadPublicSummary(showToast) {
+      if (isPreviewMode()) {
+        updateSummaryMetricsUI();
+        renderSummaryTable();
+        return;
+      }
+
+      try {
+        let res;
+        if (isGasEmbedded()) {
+          res = await new Promise(function (resolve, reject) {
+            google.script.run
+              .withSuccessHandler(resolve)
+              .withFailureHandler(reject)
+              .getPublicSummary();
+          });
+        } else {
+          const sep = GAS_API_URL.indexOf('?') === -1 ? '?' : '&';
+          const resp = await fetch(GAS_API_URL.trim() + sep + 'action=summary&t=' + Date.now(), {
+            method: 'GET',
+            redirect: 'follow'
+          });
+          res = await resp.json();
+        }
+
+        if (res && res.success) {
+          state.summaryStats = res.summary || state.summaryStats;
+          state.summaryItems = Array.isArray(res.items) ? res.items : [];
+          state.summaryUpdatedAt = res.updatedAt || '';
+          updateSummaryMetricsUI();
+          renderSummaryTable();
+
+          if (showToast) {
+            Swal.fire({
+              toast: true,
+              position: 'top-end',
+              icon: 'success',
+              title: 'อัปเดตข้อมูลล่าสุดแล้ว',
+              showConfirmButton: false,
+              timer: 1600
+            });
+          }
+        }
+      } catch (err) {
+        console.warn('loadPublicSummary warning:', err);
+        document.getElementById('summaryUpdatedAt').textContent = 'ไม่สามารถเชื่อมต่อข้อมูลสรุปได้ในขณะนี้';
+      }
+    }
+
+    function updateSummaryMetricsUI() {
+      const s = state.summaryStats || {};
+      document.getElementById('topResponseCount').textContent = s.totalAgencies || 0;
+      document.getElementById('sumTotalAgencies').textContent = s.totalAgencies || 0;
+      document.getElementById('sumHonorOnly').textContent = s.honorOnlyCount || 0;
+      document.getElementById('sumSupport').textContent = s.supportCount || 0;
+      document.getElementById('sumAttendees').textContent = s.totalAttendees || 0;
+      document.getElementById('summaryUpdatedAt').textContent = state.summaryUpdatedAt
+        ? 'อัปเดตล่าสุด: ' + state.summaryUpdatedAt
+        : 'ข้อมูลล่าสุดแบบ Real-time';
+    }
+
+    function renderSummaryTable() {
+      const wrap = document.getElementById('summaryListWrap');
+      const q = (document.getElementById('summarySearchInput').value || '').trim().toLowerCase();
+
+      const filtered = state.summaryItems.filter(function (item) {
+        if (!q) return true;
+        const hay = (
+          (item.agencyName || '') + ' ' +
+          (item.participationType || '') + ' ' +
+          (item.supportType || '') + ' ' +
+          (item.supportDetail || '')
+        ).toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+
+      if (filtered.length === 0) {
+        wrap.innerHTML = '<p class="py-8 text-center text-sm text-slate-500">' +
+          (state.summaryItems.length === 0 ? 'ยังไม่มีหน่วยงานส่งแบบตอบรับเข้ามาในระบบ' : 'ไม่พบหน่วยงานที่ตรงกับคำค้นหา') +
+          '</p>';
+        return;
+      }
+
+      wrap.innerHTML = filtered.map(function (item) {
+        const isSup = item.participationType === TYPE_SUPPORT;
+        const typeBadge = isSup
+          ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gold-100 text-gold-700">' + escapeHtml(item.supportType || 'ร่วมสนับสนุน') + '</span>'
+          : '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-lotus-100 text-lotus-900">เป็นเกียรติในงาน</span>';
+
+        const slipBadge = item.slipStatus === 'แนบสลิปแล้ว'
+          ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800">แนบสลิปแล้ว</span>'
+          : '';
+
+        const detailLine = isSup && item.supportDetail && item.supportDetail !== '-'
+          ? '<p class="text-xs text-slate-600 mt-1">' + escapeHtml(item.supportDetail) + '</p>'
+          : '';
+
+        return (
+          '<div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">' +
+            '<div class="min-w-0">' +
+              '<div class="font-medium text-sm sm:text-base text-lotus-950">' + escapeHtml(item.agencyName) + '</div>' +
+              detailLine +
+              '<div class="text-xs text-slate-500 mt-1 tabular-nums">' +
+                'รหัส ' + escapeHtml(item.responseId) + ' · ผู้เข้าร่วม ' + escapeHtml(item.totalAttendees) + ' คน · ' + escapeHtml(item.timestamp) +
+              '</div>' +
+            '</div>' +
+            '<div class="flex flex-wrap items-center gap-1.5 shrink-0">' +
+              typeBadge +
+              slipBadge +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    /**
+     * แสดงหลักฐานการตอบรับหลังส่งข้อมูลสำเร็จ
+     */
+    function renderReceiptView(receipt) {
+      const rows = [
+        ['รหัสอ้างอิงการตอบรับ', '<span class="font-mono font-bold text-lotus-900">' + escapeHtml(receipt.responseId) + '</span>'],
+        ['วันเวลาที่บันทึก', '<span class="tabular-nums">' + escapeHtml(receipt.timestamp) + '</span>'],
+        ['รูปแบบการตอบรับ', '<strong class="text-lotus-950">' + escapeHtml(receipt.participationType) + '</strong>'],
+        ['ชื่อหน่วยงาน', '<strong class="text-lotus-950">' + escapeHtml(receipt.agencyName) + '</strong>'],
+        ['หัวหน้าหน่วยงาน', escapeHtml(receipt.headName) + ' <span class="text-xs text-slate-500">(' + escapeHtml(receipt.headAttendance) + ')</span>']
+      ];
+
+      if (receipt.headAttendance === 'มอบหมายผู้แทนเข้าร่วม' && receipt.delegateName) {
+        rows.push(['ผู้ที่ได้รับมอบหมาย', escapeHtml(receipt.delegateName)]);
+      }
+
+      rows.push([
+        'จำนวนผู้เข้าร่วมทั้งหมด',
+        '<strong class="tabular-nums">' + escapeHtml(receipt.totalAttendees) + ' คน</strong>' +
+        ' <span class="text-xs text-slate-500">(หัวหน้า/ผู้แทน 1 คน + ผู้ติดตาม ' + escapeHtml(receipt.followerCount) + ' คน)</span>'
+      ]);
+
+      if (receipt.participationType === TYPE_SUPPORT) {
+        rows.push(['ประเภทการสนับสนุน', '<strong class="text-gold-700">' + escapeHtml(receipt.supportType) + '</strong>']);
+        rows.push(['รายละเอียดการสนับสนุน', escapeHtml(receipt.supportDetail)]);
+        if (receipt.supportType === SUPPORT_MONEY) {
+          const slipText = receipt.hasSlip
+            ? '<span class="text-emerald-700 font-semibold">อัปโหลดสลิปลง Google Drive เรียบร้อยแล้ว</span>'
+            : '<span class="text-amber-700 font-medium">' + escapeHtml(receipt.slipStatus || 'รอส่งสลิปภายหลัง') + '</span>';
+          rows.push(['สถานะหลักฐานการโอนเงิน', slipText]);
+        }
+      }
+
+      rows.push([
+        'ผู้ประสานงาน',
+        escapeHtml(receipt.coordinatorName) + (receipt.coordinatorPosition ? ' (' + escapeHtml(receipt.coordinatorPosition) + ')' : '')
+      ]);
+
+      document.getElementById('receiptDetails').innerHTML = rows.map(function (r) {
+        return (
+          '<div class="py-2.5 flex flex-col sm:flex-row sm:justify-between gap-1">' +
+            '<dt class="text-slate-600 shrink-0">' + r[0] + '</dt>' +
+            '<dd class="sm:text-right text-slate-900 break-words">' + r[1] + '</dd>' +
+          '</div>'
+        );
+      }).join('');
+
+      document.getElementById('rsvpForm').classList.add('hidden');
+      document.getElementById('summarySection').classList.add('hidden');
+      document.getElementById('receiptSection').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function startNewResponse() {
+      resetFormFields();
+      switchView('form');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function resetFormFields() {
+      document.getElementById('rsvpForm').reset();
+      state.followerValues = {};
+      clearSlipSelection();
+      clearAllErrors();
+      updatePayLaterVisual();
+      handleParticipationTypeChange();
+      handleHeadAttendanceChange();
+      handleSupportTypeChange();
+    }
+
+    async function confirmResetForm() {
+      const res = await Swal.fire({
+        icon: 'question',
+        title: 'ล้างข้อมูลในแบบฟอร์ม?',
+        text: 'ข้อมูลที่กรอกไว้ทั้งหมดจะถูกล้างออก',
+        showCancelButton: true,
+        confirmButtonColor: '#83184B',
+        cancelButtonColor: '#64748B',
+        confirmButtonText: 'ล้างข้อมูล',
+        cancelButtonText: 'ยกเลิก'
+      });
+      if (res.isConfirmed) {
+        resetFormFields();
+      }
+    }
+
+    /**
+     * ตรวจสอบความครบถ้วนและส่งข้อมูลแบบตอบรับ
+     */
+    async function handleFormSubmit(e) {
+      e.preventDefault();
+      if (state.isSubmitting) return;
+
+      clearAllErrors();
+      let firstInvalidEl = null;
+
+      function flagInvalid(errId, inputId, msg, scrollTarget) {
+        showError(errId, inputId, msg);
+        if (!firstInvalidEl) {
+          firstInvalidEl = scrollTarget || document.getElementById(inputId) || document.getElementById(errId);
+        }
+      }
+
+      const pChecked = document.querySelector('input[name="participationType"]:checked');
+      const participationType = pChecked ? pChecked.value : '';
+      if (!participationType) {
+        flagInvalid('errParticipationType', null, 'กรุณาเลือกรูปแบบการตอบรับเข้าร่วมงาน', document.getElementById('errParticipationType').parentElement);
+      }
+
+      const agencyName = document.getElementById('agencyName').value.trim();
+      if (!agencyName) flagInvalid('errAgencyName', 'agencyName', 'กรุณาระบุชื่อหน่วยงาน');
+
+      const headName = document.getElementById('headName').value.trim();
+      if (!headName) flagInvalid('errHeadName', 'headName', 'กรุณาระบุชื่อ-สกุล หัวหน้าหน่วยงาน');
+
+      const headPosition = document.getElementById('headPosition').value.trim();
+      const headAttChecked = document.querySelector('input[name="headAttendance"]:checked');
+      const headAttendance = headAttChecked ? headAttChecked.value : 'เข้าร่วมด้วยตนเอง';
+      let delegateName = '';
+      let delegatePosition = '';
+
+      if (headAttendance === 'มอบหมายผู้แทนเข้าร่วม') {
+        delegateName = document.getElementById('delegateName').value.trim();
+        delegatePosition = document.getElementById('delegatePosition').value.trim();
+        if (!delegateName) flagInvalid('errDelegateName', 'delegateName', 'กรุณาระบุชื่อ-สกุล ผู้ที่ได้รับมอบหมาย');
+        if (!delegatePosition) flagInvalid('errDelegatePosition', 'delegatePosition', 'กรุณาระบุตำแหน่ง ผู้ที่ได้รับมอบหมาย');
+      }
+
+      // เก็บรายชื่อผู้ติดตามตามสิทธิ์ (2 หรือ 5 คน)
+      const isSupport = participationType === TYPE_SUPPORT;
+      const maxFollowers = isSupport ? 5 : 2;
+      const followers = [];
+      for (let i = 1; i <= maxFollowers; i++) {
+        const fName = (document.getElementById('followerName_' + i) ? document.getElementById('followerName_' + i).value : '').trim();
+        const fPos = (document.getElementById('followerPos_' + i) ? document.getElementById('followerPos_' + i).value : '').trim();
+        if (fName) {
+          followers.push({ name: fName, position: fPos });
+        }
+      }
+
+      // ตรวจสอบส่วนสนับสนุน (กรณีเลือกประสงค์สนับสนุน)
+      let supportType = '';
+      let supportAmount = '';
+      let foodItemDetail = '';
+      let otherSupportDetail = '';
+      const payLater = document.getElementById('payLaterCheck').checked;
+
+      if (isSupport) {
+        supportType = document.getElementById('supportType').value.trim();
+        if (!supportType) {
+          flagInvalid('errSupportType', 'supportType', 'กรุณาเลือกประเภทการสนับสนุน');
+        } else if (supportType === SUPPORT_MONEY) {
+          supportAmount = document.getElementById('supportAmount').value.trim();
+          const numAmt = Number(supportAmount);
+          if (!supportAmount || isNaN(numAmt) || numAmt <= 0) {
+            flagInvalid('errSupportAmount', 'supportAmount', 'กรุณาระบุจำนวนเงินที่สนับสนุนเป็นตัวเลขมากกว่า 0');
+          }
+          if (!payLater && !state.slipPayload) {
+            flagInvalid('errSlipFile', null, 'กรุณาแนบไฟล์สลิปแจ้งการโอนเงิน หรือติ๊กเลือกส่งสลิปภายหลัง', document.getElementById('slipDropzone'));
+          }
+        } else if (supportType === SUPPORT_FOOD) {
+          foodItemDetail = document.getElementById('foodItemDetail').value.trim();
+          if (!foodItemDetail) {
+            flagInvalid('errFoodItemDetail', 'foodItemDetail', 'กรุณาระบุรายการอาหารที่ประสงค์สนับสนุน');
+          }
+        } else if (supportType === SUPPORT_OTHER) {
+          otherSupportDetail = document.getElementById('otherSupportDetail').value.trim();
+          if (!otherSupportDetail) {
+            flagInvalid('errOtherSupportDetail', 'otherSupportDetail', 'กรุณาระบุรายละเอียดสิ่งที่ประสงค์สนับสนุน');
+          }
+        }
+      }
+
+      // ตรวจสอบข้อมูลผู้ประสานงาน (บังคับทุกประเภท)
+      const coordinatorName = document.getElementById('coordinatorName').value.trim();
+      const coordinatorPosition = document.getElementById('coordinatorPosition').value.trim();
+      const coordinatorPhoneRaw = document.getElementById('coordinatorPhone').value.trim();
+      const cleanPhone = coordinatorPhoneRaw.replace(/[^\d]/g, '');
+      const additionalNote = document.getElementById('additionalNote').value.trim();
+
+      if (!coordinatorName) flagInvalid('errCoordinatorName', 'coordinatorName', 'กรุณาระบุชื่อ-สกุล ผู้ประสานงาน');
+      if (!coordinatorPosition) flagInvalid('errCoordinatorPosition', 'coordinatorPosition', 'กรุณาระบุตำแหน่ง ผู้ประสานงาน');
+      if (cleanPhone.length < 9 || cleanPhone.length > 10) {
+        flagInvalid('errCoordinatorPhone', 'coordinatorPhone', 'กรุณาระบุเบอร์โทรศัพท์ผู้ประสานงาน 9–10 หลักให้ถูกต้อง');
+      }
+
+      if (firstInvalidEl) {
+        firstInvalidEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (typeof firstInvalidEl.focus === 'function') {
+          setTimeout(function () { firstInvalidEl.focus(); }, 300);
+        }
+        Swal.fire({
+          toast: true,
+          position: 'top-end',
+          icon: 'warning',
+          title: 'กรุณากรอกข้อมูลที่จำเป็นให้ครบถ้วน',
+          showConfirmButton: false,
+          timer: 2600
+        });
+        return;
+      }
+
+      const payload = {
+        participationType: participationType,
+        agencyName: agencyName,
+        headName: headName,
+        headPosition: headPosition,
+        headAttendance: headAttendance,
+        delegateName: delegateName,
+        delegatePosition: delegatePosition,
+        followers: followers,
+        supportType: supportType,
+        supportAmount: supportAmount,
+        foodItemDetail: foodItemDetail,
+        otherSupportDetail: otherSupportDetail,
+        payLater: payLater,
+        slipFile: (isSupport && supportType === SUPPORT_MONEY && state.slipPayload)
+          ? {
+              base64: state.slipPayload.base64,
+              mimeType: state.slipPayload.mimeType,
+              fileName: state.slipPayload.fileName
+            }
+          : null,
+        coordinatorName: coordinatorName,
+        coordinatorPosition: coordinatorPosition,
+        coordinatorPhone: cleanPhone,
+        additionalNote: additionalNote
+      };
+
+      const loadingLabel = payload.slipFile
+        ? 'กำลังอัปโหลดสลิปและบันทึกข้อมูล...'
+        : 'กำลังบันทึกแบบตอบรับ...';
+
+      setSubmitting(true, loadingLabel);
+      try {
+        const res = await callBackendSubmit(payload);
+        if (!res || !res.success) {
+          throw new Error((res && res.message) || 'ไม่สามารถบันทึกข้อมูลได้ กรุณาลองใหม่อีกครั้ง');
+        }
+
+        if (res.summary) {
+          state.summaryStats = res.summary;
+          updateSummaryMetricsUI();
+        }
+        renderReceiptView(res.receipt);
+      } catch (err) {
+        console.error('submitRsvp failed:', err);
+        Swal.fire({
+          icon: 'error',
+          title: 'ส่งแบบตอบรับไม่สำเร็จ',
+          text: err.message || 'เกิดข้อผิดพลาดในการเชื่อมต่อ กรุณาลองใหม่อีกครั้ง',
+          confirmButtonColor: '#83184B',
+          confirmButtonText: 'ตกลง'
+        });
+      } finally {
+        setSubmitting(false);
+      }
+    }
+
+    // ========================================================================
+    // INITIALIZATION
+    // ========================================================================
+    document.addEventListener('DOMContentLoaded', function () {
+      if (isPreviewMode()) {
+        document.getElementById('demoNoticeBar').classList.remove('hidden');
+      }
+
+      // เตรียมแถวผู้ติดตามเริ่มต้น (2 คน)
+      renderFollowerRows(2);
+
+      // Event Listeners
+      document.querySelectorAll('input[name="participationType"]').forEach(function (el) {
+        el.addEventListener('change', handleParticipationTypeChange);
+      });
+      document.querySelectorAll('input[name="headAttendance"]').forEach(function (el) {
+        el.addEventListener('change', handleHeadAttendanceChange);
+      });
+      document.getElementById('supportType').addEventListener('change', handleSupportTypeChange);
+      document.getElementById('payLaterCheck').addEventListener('change', updatePayLaterVisual);
+      document.getElementById('rsvpForm').addEventListener('submit', handleFormSubmit);
+
+      // ล้างสีแดงทันทีเมื่อเริ่มพิมพ์ใหม่
+      [
+        ['agencyName', 'errAgencyName'],
+        ['headName', 'errHeadName'],
+        ['delegateName', 'errDelegateName'],
+        ['delegatePosition', 'errDelegatePosition'],
+        ['supportAmount', 'errSupportAmount'],
+        ['foodItemDetail', 'errFoodItemDetail'],
+        ['otherSupportDetail', 'errOtherSupportDetail'],
+        ['coordinatorName', 'errCoordinatorName'],
+        ['coordinatorPosition', 'errCoordinatorPosition'],
+        ['coordinatorPhone', 'errCoordinatorPhone']
+      ].forEach(function (pair) {
+        const el = document.getElementById(pair[0]);
+        if (el) {
+          el.addEventListener('input', function () { clearError(pair[1], pair[0]); });
+        }
+      });
+
+      // กรองช่องเบอร์โทรให้พิมพ์เฉพาะตัวเลขและขีดคั่น
+      document.getElementById('coordinatorPhone').addEventListener('input', function (e) {
+        e.target.value = e.target.value.replace(/[^\d\-\s]/g, '');
+      });
+
+      // จัดการอัปโหลดสลิป (เลือกไฟล์ + Drag & Drop)
+      const slipInput = document.getElementById('slipFileInput');
+      const dropzone = document.getElementById('slipDropzone');
+      slipInput.addEventListener('change', function (e) {
+        if (e.target.files && e.target.files[0]) {
+          handleSlipFileSelected(e.target.files[0]);
+        }
+      });
+      ['dragenter', 'dragover'].forEach(function (evName) {
+        dropzone.addEventListener(evName, function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          dropzone.classList.add('dropzone-active');
+        });
+      });
+      ['dragleave', 'drop'].forEach(function (evName) {
+        dropzone.addEventListener(evName, function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          dropzone.classList.remove('dropzone-active');
+        });
+      });
+      dropzone.addEventListener('drop', function (e) {
+        if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+          handleSlipFileSelected(e.dataTransfer.files[0]);
+        }
+      });
+
+      // โหลดยอดสรุปเบื้องต้น
+      loadPublicSummary(false);
+    });
+  </script>
+</body>
+</html>
