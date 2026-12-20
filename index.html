@@ -357,12 +357,9 @@
                 <span class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
                   เข้าร่วมเฉพาะเป็นเกียรติในงาน
                 </span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-lotus-100 text-lotus-900">
-                  ไม่จำกัดจำนวนผู้ติดตาม
-                </span>
               </div>
               <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                หัวหน้าหน่วยงานหรือผู้ที่ได้รับมอบหมายเข้าร่วมเป็นเกียรติในกิจกรรมสภากาแฟ พร้อมระบุรายชื่อผู้ติดตามได้ไม่จำกัดจำนวน
+                หัวหน้าหน่วยงานหรือผู้ที่ได้รับมอบหมายเข้าร่วมเป็นเกียรติในกิจกรรมสภากาแฟ พร้อมระบุรายชื่อผู้ติดตาม (ถ้ามี)
               </p>
             </div>
           </label>
@@ -380,12 +377,9 @@
                 <span class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
                   ประสงค์สนับสนุนและเข้าร่วมงาน
                 </span>
-                <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-gold-100 text-gold-700">
-                  ร่วมสนับสนุน • ไม่จำกัดผู้ติดตาม
-                </span>
               </div>
               <p class="mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                ร่วมสนับสนุนงบประมาณ (เงิน) / ซุ้มอาหาร / อื่นๆ พร้อมระบุรายชื่อผู้ติดตามได้ไม่จำกัดจำนวน
+                ร่วมสนับสนุนงบประมาณ (เงิน) / ซุ้มอาหาร / อื่นๆ พร้อมระบุรายชื่อผู้ติดตาม (ถ้ามี)
               </p>
             </div>
           </label>
@@ -519,24 +513,19 @@
           </div>
         </div>
 
-        <!-- รายชื่อผู้ติดตาม (ไม่จำกัดจำนวน เพิ่ม/ลบแถวได้อิสระ) -->
+        <!-- รายชื่อผู้ติดตาม (เพิ่ม/ลบแถวได้อิสระ) -->
         <div class="pt-4 border-t border-slate-100">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-            <div>
-              <h3 class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
-                รายชื่อผู้ติดตาม <span class="text-xs font-normal text-slate-500">(เว้นว่างได้หากไม่มี)</span>
-              </h3>
-              <p id="followerLimitHint" class="text-xs text-slate-600 mt-0.5">
-                สามารถระบุรายชื่อผู้ติดตามได้ไม่จำกัดจำนวน โดยกดปุ่ม “เพิ่มผู้ติดตาม” ด้านล่าง
-              </p>
-            </div>
-            <span id="followerLimitBadge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-lotus-100 text-lotus-900 tabular-nums">
-              ไม่จำกัดจำนวน
-            </span>
+          <div class="mb-2.5">
+            <h3 class="font-heading text-sm sm:text-base font-semibold text-lotus-950">
+              รายชื่อผู้ติดตาม <span class="text-xs font-normal text-slate-500">(เว้นว่างได้หากไม่มี)</span>
+            </h3>
+            <p id="followerLimitHint" class="text-xs text-slate-600 mt-0.5">
+              กรอกรายชื่อผู้ติดตามที่เข้าร่วมงาน หากมีมากกว่า 1 ท่าน สามารถกดปุ่ม “+ เพิ่มผู้ติดตาม” ด้านล่าง
+            </p>
           </div>
 
           <div id="followersList" class="space-y-2.5">
-            <!-- Dynamic follower inputs rendered by JS (unlimited rows) -->
+            <!-- Dynamic follower inputs rendered by JS -->
           </div>
 
           <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
@@ -552,9 +541,7 @@
               </svg>
               <span>เพิ่มผู้ติดตาม</span>
             </button>
-            <span id="followerCountSummary" class="text-xs text-slate-500 tabular-nums">
-              เพิ่มรายชื่อผู้ติดตามได้ไม่จำกัดจำนวน
-            </span>
+            <span id="followerCountSummary" class="text-xs text-slate-500 tabular-nums"></span>
           </div>
         </div>
       </section>
@@ -1161,8 +1148,8 @@
         }
       }
       summaryEl.textContent = filledCount > 0
-        ? 'ระบุรายชื่อผู้ติดตามแล้ว ' + filledCount + ' ท่าน (เพิ่มได้ไม่จำกัด)'
-        : 'เพิ่มรายชื่อผู้ติดตามได้ไม่จำกัดจำนวน';
+        ? 'ระบุรายชื่อผู้ติดตามแล้ว ' + filledCount + ' ท่าน'
+        : '';
     }
 
     /**
